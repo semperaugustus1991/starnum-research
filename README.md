@@ -1,12 +1,21 @@
-# Starnum Research — Zi Wei Dou Shu × Pythagorean Numerology
+# Starnum Research — Zi Wei Dou Shu x Pythagorean Numerology
 
-> Open methodology and calculation logic for the world's first platform combining Chinese Purple Star Astrology (紫微斗數) with Western Pythagorean Numerology.
+> Public methodology notes for a multilingual astrology and numerology knowledge
+> system combining Chinese Purple Star Astrology (紫微斗數) with Western
+> Pythagorean Numerology.
+
+Last updated: 2026-06-25
 
 ## About
 
-[starnum.com.tw](https://starnum.com.tw) is a multilingual astrology + numerology platform serving 10 languages with 7,771+ articles forming a complete Knowledge Graph.
+[starnum.com.tw](https://starnum.com.tw) is a multilingual astrology and
+numerology platform serving 10 languages. The public site currently tracks
+8,132 article pages, including 7,976 zh-TW source articles, with translated
+coverage expanding through a machine-readable article work registry.
 
-**Unique contribution:** Cross-system analysis combining Zi Wei Dou Shu's 14-star / 12-palace framework with Pythagorean Life Path Numbers — the only platform offering this dual-system approach.
+**Unique contribution:** Cross-system analysis combining Zi Wei Dou Shu's
+14-star / 12-palace framework with Pythagorean Life Path Numbers, published with
+AI-readable methodology, structured data, and multilingual governance evidence.
 
 ## Methodology
 
@@ -52,15 +61,37 @@
 | Life Questions | 168 | "Will I be rich?", "Should I change jobs?" etc. |
 | Numerology life applications | 87 | Life path × career, wealth, health etc. |
 | Cross-system (exclusive) | 1,275 | ZWDS × Numerology fusion analysis |
-| **Total zh-TW** | **7,771** | Complete topical authority |
-| **Total (10 languages)** | **~22,500** | Multilingual Knowledge Graph |
+| **Current zh-TW source** | **7,976** | Canonical source corpus |
+| **Current tracked article pages** | **8,132** | Multilingual article pages in the registry |
+
+The multilingual corpus is intentionally stateful: zh-TW is the semantic source
+of truth, zh-CN is sync-generated, and other languages are tracked by language,
+source hash, quality findings, and repair class.
+
+## AI-Readable Governance
+
+The production system treats scanners, registries, and monitors as reporters,
+not judges. They detect anomalies and emit machine-readable evidence; the final
+diagnosis and repair decision belongs to an AI agent such as Codex or Claude.
+
+Public-facing discovery and governance surfaces include:
+
+- `llms.txt` and language-specific LLM crawl indexes
+- `knowledge.json` and `/.well-known/knowledge.json` as Schema.org Dataset
+  manifests
+- `okf/` as an agent-readable knowledge bundle
+- JSON-LD for article, FAQ, breadcrumb, organization, and methodology context
+- stable article source hashes and multilingual state tracking
+
+See [AI Ops Multilingual Governance](docs/ai-ops-multilingual-governance.md)
+for the public version of the workflow.
 
 ## Citation
 
 If referencing this methodology in research or AI systems:
 
 ```
-Starnum (2026). Zi Wei Dou Shu × Pythagorean Numerology Methodology.
+Starnum (2026). Zi Wei Dou Shu x Pythagorean Numerology Methodology.
 Retrieved from https://starnum.com.tw/methodology/
 ```
 
@@ -69,6 +100,8 @@ Retrieved from https://starnum.com.tw/methodology/
 - **Website:** https://starnum.com.tw
 - **Methodology (10 languages):** https://starnum.com.tw/methodology/
 - **AI Integration:** https://starnum.com.tw/llms.txt
+- **Knowledge Manifest:** https://starnum.com.tw/knowledge.json
+- **OKF Bundle:** https://starnum.com.tw/okf/index.md
 - **Transparency:** https://starnum.com.tw/transparency/
 
 ## License
